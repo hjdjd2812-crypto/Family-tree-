@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Amiri:wght@700&display=swap');
+:root { --gold: #b38b4d; --dark: #3a2a1d; }
+
+body { background: #1a1a1a; direction: rtl; font-family: 'Amiri', serif; margin: 0; }
+.header-tools { text-align: center; padding: 20px; background: #222; border-bottom: 3px solid var(--gold); position: sticky; top: 0; z-index: 1000; }
+#name-input-box { padding: 12px; font-size: 1.2rem; width: 200px; border: 2px solid var(--gold); border-radius: 5px; outline: none; }
+.control-btn { padding: 12px 20px; font-size: 1.1rem; cursor: pointer; font-family: 'Amiri'; margin: 0 5px; border-radius: 5px; border: none; font-weight: bold; }
+.add-btn-main { background: var(--gold); color: #fff; }
+.delete-btn-main { background: #721c24; color: white; }
+.download-btn-main { background: #000; color: var(--gold); border: 2px solid var(--gold); }
+
+.canvas-wrapper { background: #f2e8cf; padding: 100px; display: inline-block; min-width: 100%; }
+.main-frame { border: 15px double var(--gold); padding: 80px; text-align: center; }
+.tree-title { font-size: 3.5rem; color: var(--dark); margin-bottom: 80px; border-bottom: 4px solid var(--gold); display: inline-block; }
+
+.tree-container { display: flex; justify-content: center; }
+.family-unit { display: flex; flex-direction: column; align-items: center; margin: 0 10px; cursor: pointer; padding: 10px; border-radius: 10px; }
+.family-unit.selected { background: rgba(184, 134, 11, 0.2); outline: 2px dashed var(--gold); }
+.children-row { display: flex; justify-content: center; align-items: flex-start; margin-top: 50px; gap: 20px; }
+.node-luxury { border: 3px solid var(--dark); padding: 15px 25px; min-width: 150px; border-radius: 4px; box-shadow: 0 5px 15px rgba(0,0,0,0.2); }
+.name-display { font-size: 1.8rem; font-weight: bold; white-space: nowrap; }
+
+/* تدرج الألوان السبعة (من الأسود للأبيض) */
+.gen-1 > .node-luxury { background: #000000; color: #d4af37; border-color: #d4af37; } /* صافي: أسود */
+.gen-2 > .node-luxury { background: #2d1b10; color: #ffffff; border-color: #b38b4d; } /* مهر: بني محروق */
+.gen-3 > .node-luxury { background: #4e342e; color: #ffffff; border-color: #b38b4d; } /* ثامر: بني غامق */
+.gen-4 > .node-luxury { background: #795548; color: #ffffff; border-color: #3a2a1d; } /* جافل: بني متوسط */
+.gen-5 > .node-luxury { background: #a1887f; color: #000000; border-color: #3a2a1d; } /* صدام: بني فاتح/بيج */
+.gen-6 > .node-luxury { background: #d7ccc8; color: #000000; border-color: #3a2a1d; } /* رياض: كريمي */
+.gen-7 > .node-luxury { background: #ffffff; color: #000000; border-color: #b38b4d; } /* منتظر: أبيض */
+
+.hide-ui .header-tools, .hide-ui .selected { background: none !important; outline: none !important; }
